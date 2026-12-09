@@ -156,8 +156,9 @@ COMPANY = {
         "Impresa familiare di Rossano (oggi Corigliano-Rossano, provincia di Cosenza), "
         "attiva nella liquirizia dal 1731 e guidata dalla dodicesima generazione della "
         "famiglia. Lo stabilimento si trova in Contrada Amarelli, lungo la SS106 ionica. "
-        "Pur avendo un marchio noto a livello internazionale, è una PMI: nel 2017 "
-        "Dissapore riportava circa 4 milioni di euro di fatturato e 40 dipendenti. "
+        "Pur avendo un marchio noto a livello internazionale, è una PMI: secondo "
+        "L'Economia del Corriere della Sera (dicembre 2025) ha 40 dipendenti e nel 2024 "
+        "ha superato i 5 milioni di euro di fatturato. "
         "Accanto alla fabbrica c'è il Museo della Liquirizia 'Giorgio Amarelli' "
         "(aperto nel 2001, circa 40.000 visitatori l'anno)."
     ),
@@ -189,11 +190,13 @@ COMPANY = {
          "https://www.dissapore.com/notizie/liquirizia-amarelli-museo/"),
         ("Fortune Italia - Amarelli: la liquirizia diventata orgoglio calabrese (2025)",
          "https://www.fortuneita.com/?p=373554"),
-        ("We Wealth - Intervista a Pina Amarelli Mengano",
+        ("L'Economia - Corriere della Sera - Amarelli, maison di lusso per il profumo di liquirizia (15/12/2025)",
+         "https://www.store.rubbettinoeditore.it/wp-content/uploads/2026/01/leconomia-del-correire-delle-sera-amarelli-cruciani.pdf"),
+        ("We Wealth - Liquirizia Amarelli, le radici di un successo profondo quasi tre secoli (intervista a Pina Amarelli Mengano)",
          "https://www.we-wealth.com/news/intervista-pina-mengano-amarelli-liquirizia-calabria"),
-        ("Consiglio d'Europa - European Route of Industrial Heritage, scheda Amarelli",
+        ("Consiglio d'Europa - European Route of Industrial Heritage, \"Amarelli\" Licorice Factory",
          "https://www.coe.int/en/web/cultural-routes/-/-amarelli-licorice-factory"),
-        ("Redcare - Liquirizia Amarelli (canale farmacia online)",
+        ("Redcare - Liquirizia Amarelli: la liquirizia italiana dal 1731 (canale farmacia online)",
          "https://www.redcare.it/marchi/amarelli"),
     ],
 }
