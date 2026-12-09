@@ -1,0 +1,6 @@
+name: pw23
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - matplotlib

@@ -1,0 +1,4 @@
+# Fine riga corretti su qualsiasi sistema
+*.bat     text eol=crlf
+*.command text eol=lf
+*.py      text eol=lf

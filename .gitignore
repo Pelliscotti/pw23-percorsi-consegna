@@ -1,0 +1,17 @@
+# Cache e compilati Python
+__pycache__/
+*.py[cod]
+
+# Ambienti virtuali
+venv/
+.venv/
+env/
+
+# IDE e sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# File temporanei di Word (se la relazione viene aperta dentro il repository)
+~$*.docx
