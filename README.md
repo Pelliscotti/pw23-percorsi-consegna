@@ -203,9 +203,6 @@ Il programma è deterministico: con gli stessi dati produce sempre gli stessi ri
 - **Online**: [https://pelliscotti.github.io/pw23-percorsi-consegna/](https://pelliscotti.github.io/pw23-percorsi-consegna/)
 - **In locale**: aprire `docs/index.html` con un browser.
 
-Per pubblicarla: *Settings → Pages → Build and deployment → Source: Deploy from a branch →
-Branch: `main`, cartella `/docs` → Save*. Dopo uno o due minuti la pagina è online.
-
 ---
 
 ## Modificare l'istanza
